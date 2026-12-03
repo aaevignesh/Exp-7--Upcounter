@@ -147,6 +147,7 @@ In DVE:
 ●	Confirm that count resets to 0000 immediately whenever rst = 1, independent of clk.
 
 The waveform should agree with the state transition table.
+
 <img width="519" height="902" alt="Screenshot 2026-11-30 101530" src="https://github.com/user-attachments/assets/14ec4e14-c60f-4c6a-b53e-cdb81075a21d" />
 
 
